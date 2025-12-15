@@ -1,0 +1,11 @@
+{
+  "author": "Alexander Nagelberg",
+  "description": "Meshtastic MQTT to discord bridge",
+  "license": "MIT",
+  "dependencies": {
+    "@meshtastic/js": "npm:@jsr/meshtastic__js@^2.6.0-0",
+    "@meshtastic/protobufs": "npm:@jsr/meshtastic__protobufs@^2.7.12-1",
+    "discord.js": "^14.25.1",
+    "mqtt": "^5.14.1"
+  }
+}
